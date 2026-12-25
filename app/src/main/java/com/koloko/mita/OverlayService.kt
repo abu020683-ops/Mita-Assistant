@@ -241,7 +241,7 @@ class OverlayService : Service(), TextToSpeech.OnInitListener {
         CoroutineScope(Dispatchers.IO).launch {
             try {
                 val p1 = "https://"
-                val p2 = generativelanguage.googleapis.com"
+                val p2 = "generativelanguage.googleapis.com")
                 val p3 = "/v1beta/models/gemini-2.0-flash:generateContent?key=$apiKey"
                 val url = p1 + p2 + p3
 
